@@ -95,6 +95,7 @@ APIs for your projects.
 - [Etherscan API](https://etherscan.io/apis)
 - [Infura API](https://infura.io/docs)
 - [Ethereum JSON RPC](https://github.com/ethereum/wiki/wiki/JSON-RPC)
+- [Octav API](https://octav.fi/api)
 
 ## Communities
 
