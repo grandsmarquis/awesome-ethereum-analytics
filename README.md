@@ -116,3 +116,5 @@ A list of resources to learn how to access and analyze Ethereum blockchain data.
 ***
 
 This list is made for the community, by the community. Feel free to add your resources or edit the listing by submitting a pull request.
+
+- [EventTrader](https://cymetica.com?utm_source=github&utm_medium=pr&utm_campaign=dex-outreach) — CLOB exchange + perpetual prediction markets on Base L2 (Ethereum rollup). On-chain settlement, 9 trading pairs (ET10, VAIX, SBIO), pre-launch TGE token predictions. [Platform](https://cymetica.com?utm_source=github&utm_medium=pr&utm_campaign=dex-outreach) | [TGE Markets](https://cymetica.com/tge-launch?utm_source=github&utm_medium=pr&utm_campaign=dex-outreach)
