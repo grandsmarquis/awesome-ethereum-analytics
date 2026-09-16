@@ -52,6 +52,7 @@ DEX trackers explore usage of [decentralized exchanges](https://collaborate.theb
 - [Bloxy's DEX analytics](https://stat.bloxy.info/superset/dashboard/dex/?standalone=true)
 - [0xTracker](https://0xtracker.com/)
 - [0x protocol on DAppBoard](https://dappboard.com/dapp/0x)
+- [Deep Blue Alpha](https://deepbluealpha.io/) — Real-time Ethereum whale wallet tracker. Monitors 20,000+ whale wallets across DEXs with live trade feeds, buy/sell classification, conviction scoring, and net flow analysis. Free, no signup required.
 
 ## NFT trackers
 
